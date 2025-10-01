@@ -1,0 +1,41 @@
+book_id,name,author,publish_date,category,available
+1,Introduction to Python,John Doe,2018-07-15,Programming,1
+2,Mathematics for Class 12,Jane Smith,2019-03-20,Mathematics,1
+3,Physics Fundamentals,Albert Newton,2017-11-10,Physics,0
+4,Modern Chemistry,Marie Curie,2020-06-25,Chemistry,1
+5,History of India,Romila Thapar,2016-02-18,History,1
+6,English Grammar Guide,William Collins,2015-09-05,English,1
+7,Computer Networks,Andrew Tanenbaum,2018-12-01,Computers,0
+8,World Geography,David Clarke,2019-08-14,Geography,1
+9,Economics Basics,Adam Keynes,2017-01-30,Economics,1
+10,Biology for Beginners,Charles Darwin,2021-04-12,Biology,1
+11,Data Science Essentials,Rajesh Kumar,2022-08-10,Programming,1
+12,Advanced Mathematics,Shreya Nair,2018-05-18,Mathematics,1
+13,Organic Chemistry,Marie Curie,2019-09-20,Chemistry,0
+14,Modern Physics,Albert Newton,2020-01-12,Physics,1
+15,Ancient Civilizations,Romila Thapar,2017-07-05,History,1
+16,English Literature Classics,William Collins,2016-11-22,English,1
+17,Programming in C++,John Doe,2021-02-14,Programming,1
+18,Geography of India,David Clarke,2018-03-30,Geography,1
+19,Principles of Economics,Adam Keynes,2019-06-10,Economics,0
+20,Biology Advanced,Charles Darwin,2020-10-05,Biology,1
+21,Discrete Mathematics,Jane Smith,2018-09-10,Mathematics,1
+22,Quantum Mechanics,Albert Newton,2019-04-22,Physics,1
+23,Physical Chemistry,Marie Curie,2021-01-15,Chemistry,1
+24,Indian Freedom Struggle,Romila Thapar,2018-08-30,History,1
+25,English Writing Skills,William Collins,2017-03-12,English,1
+26,Operating Systems,Andrew Tanenbaum,2019-11-05,Computers,1
+27,Geographical Wonders,David Clarke,2020-02-18,Geography,1
+28,Microeconomics,Adam Keynes,2018-06-25,Economics,1
+29,Genetics Explained,Charles Darwin,2019-12-10,Biology,1
+30,Machine Learning Basics,Rajesh Kumar,2021-07-20,Programming,1
+31,Linear Algebra,Shreya Nair,2020-05-18,Mathematics,1
+32,Astrophysics,Albert Newton,2022-03-14,Physics,1
+33,Inorganic Chemistry,Marie Curie,2017-10-05,Chemistry,1
+34,World History,Romila Thapar,2019-01-25,History,1
+35,English for Beginners,William Collins,2020-09-15,English,1
+36,Database Systems,Andrew Tanenbaum,2021-06-10,Computers,1
+37,Indian Geography,David Clarke,2017-05-22,Geography,1
+38,Macroeconomics,Adam Keynes,2020-11-30,Economics,1
+39,Human Anatomy,Charles Darwin,2018-04-18,Biology,1
+40,Python Projects,John Doe,2022-05-05,Programming,1
